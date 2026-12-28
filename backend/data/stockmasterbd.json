@@ -1,0 +1,758 @@
+{
+  "seeded": true,
+  "categories": [
+    {
+      "_id": "3d9a0ebd97dc0b19c6ecb538",
+      "name": "Laptops & Computers",
+      "description": "Business ultrabooks, workstations, and portable computing hardware.",
+      "image": "/src/assets/images/product_laptop_pro_1798449504948.jpg",
+      "createdAt": "2026-07-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "89159a53ff44adaa772cb9f1",
+      "name": "Audio & Headphones",
+      "description": "Studio headphones, wireless earbuds, and conference audio gear.",
+      "image": "/src/assets/images/product_wireless_headphones_1798449507498.jpg",
+      "createdAt": "2026-07-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "a5b7c50396ff7f16ca33a5a1",
+      "name": "Smart Wearables",
+      "description": "Connected smartwatches, fitness trackers, and wearable accessories.",
+      "image": "/src/assets/images/product_smartwatch_1798449507811.jpg",
+      "createdAt": "2026-08-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "1f212628a48c192e718f5043",
+      "name": "Peripherals",
+      "description": "Mechanical keyboards, mice, hubs, and desktop input devices.",
+      "image": "/src/assets/images/product_mechanical_keyboard_1798449507291.jpg",
+      "createdAt": "2026-08-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "20157eae69ccc5aebbea9169",
+      "name": "Office Furniture",
+      "description": "Ergonomic seating, standing desks, and modern workspace fixtures.",
+      "image": "/src/assets/images/product_ergonomic_chair_1798449506300.jpg",
+      "createdAt": "2026-09-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    }
+  ],
+  "suppliers": [
+    {
+      "_id": "45512b0e9b0ac0994187cddd",
+      "name": "Rafiqul Islam",
+      "companyName": "Bengal Tech Distributors",
+      "phone": "+880 1711-245890",
+      "email": "orders@bengaltechdist.example",
+      "address": "House 18, Road 4, Dhanmondi, Dhaka 1205",
+      "image": "",
+      "createdAt": "2026-07-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "b914a1baf43612f7c7734c28",
+      "name": "Nusrat Jahan",
+      "companyName": "Metro Acoustics BD",
+      "phone": "+880 1819-663201",
+      "email": "supply@metroacoustics.example",
+      "address": "Level 5, Multiplan Center, New Elephant Road, Dhaka",
+      "image": "",
+      "createdAt": "2026-08-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "458144e3a940b5de290b13ca",
+      "name": "Tanvir Ahmed",
+      "companyName": "Chittagong Workspace Supply",
+      "phone": "+880 1912-884120",
+      "email": "sales@ctgworkspace.example",
+      "address": "Agrabad Commercial Area, Chattogram 4100",
+      "image": "",
+      "createdAt": "2026-08-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "730252f3c82399acb673a893",
+      "name": "Farhana Yasmin",
+      "companyName": "Delta Peripheral Imports",
+      "phone": "+880 1614-390512",
+      "email": "b2b@delpaperipherals.example",
+      "address": "Plot 22, Sector 7, Uttara, Dhaka 1230",
+      "image": "",
+      "createdAt": "2026-09-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    }
+  ],
+  "products": [
+    {
+      "_id": "23a89ade27eb851a5df9251c",
+      "name": "AeroBook Pro 14 Laptop",
+      "sku": "SM-LAP-101",
+      "barcode": "8941100101014",
+      "category": "3d9a0ebd97dc0b19c6ecb538",
+      "supplier": "45512b0e9b0ac0994187cddd",
+      "image": "/src/assets/images/product_laptop_pro_1798449504948.jpg",
+      "purchasePrice": 78500,
+      "sellingPrice": 92000,
+      "currentStock": 18,
+      "minStockLevel": 6,
+      "description": "14-inch aluminum business laptop with 16GB RAM and 512GB NVMe SSD.",
+      "unit": "pcs",
+      "createdAt": "2026-07-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "5a0a665a186beea08b8fe6c2",
+      "name": "StudioANC Over-Ear Headphones",
+      "sku": "SM-AUD-204",
+      "barcode": "8941100204021",
+      "category": "89159a53ff44adaa772cb9f1",
+      "supplier": "b914a1baf43612f7c7734c28",
+      "image": "/src/assets/images/product_wireless_headphones_1798449507498.jpg",
+      "purchasePrice": 9200,
+      "sellingPrice": 12800,
+      "currentStock": 32,
+      "minStockLevel": 10,
+      "description": "Active noise cancelling wireless headphones with 40-hour battery life.",
+      "unit": "pcs",
+      "createdAt": "2026-07-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "3a2bcdf18473d817a6419739",
+      "name": "Pulse Aluminum Smartwatch",
+      "sku": "SM-WRB-309",
+      "barcode": "8941100309038",
+      "category": "a5b7c50396ff7f16ca33a5a1",
+      "supplier": "45512b0e9b0ac0994187cddd",
+      "image": "/src/assets/images/product_smartwatch_1798449507811.jpg",
+      "purchasePrice": 11500,
+      "sellingPrice": 15900,
+      "currentStock": 5,
+      "minStockLevel": 8,
+      "description": "Water-resistant slate smartwatch with woven loop band and health tracking.",
+      "unit": "pcs",
+      "createdAt": "2026-08-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "9829736df0a9fc3794b08f72",
+      "name": "KeyCraft 65% Mechanical Keyboard",
+      "sku": "SM-PER-412",
+      "barcode": "8941100412045",
+      "category": "1f212628a48c192e718f5043",
+      "supplier": "730252f3c82399acb673a893",
+      "image": "/src/assets/images/product_mechanical_keyboard_1798449507291.jpg",
+      "purchasePrice": 4800,
+      "sellingPrice": 6900,
+      "currentStock": 24,
+      "minStockLevel": 8,
+      "description": "Compact hot-swappable aluminum mechanical keyboard with tactile switches.",
+      "unit": "pcs",
+      "createdAt": "2026-08-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "1d762204cf590f5057a0d9eb",
+      "name": "ErgoMesh Executive Chair",
+      "sku": "SM-FRN-508",
+      "barcode": "8941100508052",
+      "category": "20157eae69ccc5aebbea9169",
+      "supplier": "458144e3a940b5de290b13ca",
+      "image": "/src/assets/images/product_ergonomic_chair_1798449506300.jpg",
+      "purchasePrice": 14500,
+      "sellingPrice": 19800,
+      "currentStock": 4,
+      "minStockLevel": 6,
+      "description": "Breathable lumbar-support mesh chair with brushed aluminum 5-star base.",
+      "unit": "pcs",
+      "createdAt": "2026-09-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "c2a7d33bbbc658e544c7ff77",
+      "name": "AeroDock USB-C Hub 9-in-1",
+      "sku": "SM-PER-419",
+      "barcode": "8941100419069",
+      "category": "1f212628a48c192e718f5043",
+      "supplier": "730252f3c82399acb673a893",
+      "image": "/src/assets/images/product_usb_hub_1798450172052.jpg",
+      "purchasePrice": 2400,
+      "sellingPrice": 3650,
+      "currentStock": 0,
+      "minStockLevel": 10,
+      "description": "Dual HDMI, Gigabit Ethernet, SD reader, and 100W PD pass-through hub.",
+      "unit": "pcs",
+      "createdAt": "2026-09-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "e45ed337c8ff2e3c8312e536",
+      "name": "NoteBook Slim 15 Workstation",
+      "sku": "SM-LAP-108",
+      "barcode": "8941100108076",
+      "category": "3d9a0ebd97dc0b19c6ecb538",
+      "supplier": "45512b0e9b0ac0994187cddd",
+      "image": "/src/assets/images/product_laptop_pro_1798449504948.jpg",
+      "purchasePrice": 94000,
+      "sellingPrice": 112500,
+      "currentStock": 11,
+      "minStockLevel": 4,
+      "description": "15.6-inch creator workstation with color-calibrated IPS display.",
+      "unit": "pcs",
+      "createdAt": "2026-10-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "5d6b198a691b01a327facfab",
+      "name": "ClearCast Desk Conference Mic",
+      "sku": "SM-AUD-215",
+      "barcode": "8941100215083",
+      "category": "89159a53ff44adaa772cb9f1",
+      "supplier": "b914a1baf43612f7c7734c28",
+      "image": "/src/assets/images/product_conference_mic_1798450176106.jpg",
+      "purchasePrice": 3900,
+      "sellingPrice": 5600,
+      "currentStock": 3,
+      "minStockLevel": 6,
+      "description": "Omnidirectional USB condenser microphone for boardrooms and podcasts.",
+      "unit": "pcs",
+      "createdAt": "2026-10-27T09:25:38.860Z",
+      "updatedAt": "2026-12-28T09:25:38.859Z"
+    },
+    {
+      "_id": "0c9fe7c693a19146856e496d",
+      "name": "ViewCraft 27\" Studio Monitor",
+      "sku": "SM-LAP-119",
+      "barcode": "8941100119090",
+      "category": "3d9a0ebd97dc0b19c6ecb538",
+      "supplier": "45512b0e9b0ac0994187cddd",
+      "image": "/src/assets/images/product_studio_monitor_1798450173647.jpg",
+      "purchasePrice": 34500,
+      "sellingPrice": 42900,
+      "currentStock": 14,
+      "minStockLevel": 5,
+      "description": "Frameless 27-inch IPS 4K display in anodized silver aluminum chassis.",
+      "unit": "pcs",
+      "createdAt": "2026-12-28T09:30:36.017Z",
+      "updatedAt": "2026-12-28T09:30:36.017Z"
+    },
+    {
+      "_id": "15267f8a5a15da9621405b72",
+      "name": "ArcLite Architectural Desk Lamp",
+      "sku": "SM-FRN-522",
+      "barcode": "8941100522104",
+      "category": "20157eae69ccc5aebbea9169",
+      "supplier": "458144e3a940b5de290b13ca",
+      "image": "/src/assets/images/product_desk_lamp_1798450171744.jpg",
+      "purchasePrice": 5200,
+      "sellingPrice": 7800,
+      "currentStock": 19,
+      "minStockLevel": 6,
+      "description": "Matte charcoal adjustable LED task lamp with rotary brightness dimmer.",
+      "unit": "pcs",
+      "createdAt": "2026-12-28T09:30:36.017Z",
+      "updatedAt": "2026-12-28T09:30:36.017Z"
+    }
+  ],
+  "purchases": [
+    {
+      "_id": "7d0f83fbf7107ae41fc12105",
+      "invoiceNumber": "PUR-2026-1001",
+      "supplier": "45512b0e9b0ac0994187cddd",
+      "items": [
+        {
+          "product": "23a89ade27eb851a5df9251c",
+          "productName": "AeroBook Pro 14 Laptop",
+          "sku": "SM-LAP-101",
+          "quantity": 12,
+          "purchasePrice": 78500,
+          "subtotal": 942000
+        },
+        {
+          "product": "3a2bcdf18473d817a6419739",
+          "productName": "Pulse Aluminum Smartwatch",
+          "sku": "SM-WRB-309",
+          "quantity": 10,
+          "purchasePrice": 11500,
+          "subtotal": 115000
+        }
+      ],
+      "totalAmount": 1057000,
+      "purchaseDate": "2026-08-23T09:25:38.860Z",
+      "notes": "Quarterly hardware restock batch",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-08-23T09:25:38.860Z",
+      "updatedAt": "2026-08-23T09:25:38.860Z"
+    },
+    {
+      "_id": "c36dc148593a2101243f77a6",
+      "invoiceNumber": "PUR-2026-1002",
+      "supplier": "b914a1baf43612f7c7734c28",
+      "items": [
+        {
+          "product": "5a0a665a186beea08b8fe6c2",
+          "productName": "StudioANC Over-Ear Headphones",
+          "sku": "SM-AUD-204",
+          "quantity": 25,
+          "purchasePrice": 9200,
+          "subtotal": 230000
+        },
+        {
+          "product": "5d6b198a691b01a327facfab",
+          "productName": "ClearCast Desk Conference Mic",
+          "sku": "SM-AUD-215",
+          "quantity": 8,
+          "purchasePrice": 3900,
+          "subtotal": 31200
+        }
+      ],
+      "totalAmount": 261200,
+      "purchaseDate": "2026-09-27T09:25:38.860Z",
+      "notes": "Audio catalog expansion",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-09-27T09:25:38.860Z",
+      "updatedAt": "2026-09-27T09:25:38.860Z"
+    },
+    {
+      "_id": "8f6d84532bb216e15874e308",
+      "invoiceNumber": "PUR-2026-1003",
+      "supplier": "458144e3a940b5de290b13ca",
+      "items": [
+        {
+          "product": "1d762204cf590f5057a0d9eb",
+          "productName": "ErgoMesh Executive Chair",
+          "sku": "SM-FRN-508",
+          "quantity": 10,
+          "purchasePrice": 14500,
+          "subtotal": 145000
+        }
+      ],
+      "totalAmount": 145000,
+      "purchaseDate": "2026-10-25T09:25:38.861Z",
+      "notes": "Corporate office furniture order",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-10-25T09:25:38.861Z",
+      "updatedAt": "2026-10-25T09:25:38.861Z"
+    },
+    {
+      "_id": "418757b7b369740d0ee72090",
+      "invoiceNumber": "PUR-2026-1004",
+      "supplier": "730252f3c82399acb673a893",
+      "items": [
+        {
+          "product": "9829736df0a9fc3794b08f72",
+          "productName": "KeyCraft 65% Mechanical Keyboard",
+          "sku": "SM-PER-412",
+          "quantity": 20,
+          "purchasePrice": 4800,
+          "subtotal": 96000
+        }
+      ],
+      "totalAmount": 96000,
+      "purchaseDate": "2026-12-18T09:25:38.861Z",
+      "notes": "Replenished mechanical keyboard stock",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-12-18T09:25:38.861Z",
+      "updatedAt": "2026-12-18T09:25:38.861Z"
+    }
+  ],
+  "sales": [
+    {
+      "_id": "9266f39bb9f4ab28ad4dde4f",
+      "invoiceNumber": "SAL-2026-2001",
+      "customerName": "Northstar Systems Ltd",
+      "customerPhone": "+880 1713-552010",
+      "items": [
+        {
+          "product": "23a89ade27eb851a5df9251c",
+          "productName": "AeroBook Pro 14 Laptop",
+          "sku": "SM-LAP-101",
+          "quantity": 3,
+          "purchasePrice": 78500,
+          "sellingPrice": 92000,
+          "subtotal": 276000
+        },
+        {
+          "product": "9829736df0a9fc3794b08f72",
+          "productName": "KeyCraft 65% Mechanical Keyboard",
+          "sku": "SM-PER-412",
+          "quantity": 4,
+          "purchasePrice": 4800,
+          "sellingPrice": 6900,
+          "subtotal": 27600
+        }
+      ],
+      "totalAmount": 303600,
+      "totalCost": 254700,
+      "saleDate": "2026-07-26T09:25:38.861Z",
+      "notes": "Annual team refresh",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-07-26T09:25:38.861Z",
+      "updatedAt": "2026-07-26T09:25:38.861Z"
+    },
+    {
+      "_id": "ea963dea49e0b70bed1492fc",
+      "invoiceNumber": "SAL-2026-2002",
+      "customerName": "Greenline Digital Studio",
+      "customerPhone": "+880 1814-210984",
+      "items": [
+        {
+          "product": "5a0a665a186beea08b8fe6c2",
+          "productName": "StudioANC Over-Ear Headphones",
+          "sku": "SM-AUD-204",
+          "quantity": 6,
+          "purchasePrice": 9200,
+          "sellingPrice": 12800,
+          "subtotal": 76800
+        },
+        {
+          "product": "5d6b198a691b01a327facfab",
+          "productName": "ClearCast Desk Conference Mic",
+          "sku": "SM-AUD-215",
+          "quantity": 3,
+          "purchasePrice": 3900,
+          "sellingPrice": 5600,
+          "subtotal": 16800
+        }
+      ],
+      "totalAmount": 93600,
+      "totalCost": 66900,
+      "saleDate": "2026-08-27T09:25:38.861Z",
+      "notes": "Podcast booth setup",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-08-27T09:25:38.861Z",
+      "updatedAt": "2026-08-27T09:25:38.861Z"
+    },
+    {
+      "_id": "152cde7d90c712d8a8facbad",
+      "invoiceNumber": "SAL-2026-2003",
+      "customerName": "Kamrul Hasan",
+      "customerPhone": "+880 1911-334782",
+      "items": [
+        {
+          "product": "e45ed337c8ff2e3c8312e536",
+          "productName": "NoteBook Slim 15 Workstation",
+          "sku": "SM-LAP-108",
+          "quantity": 2,
+          "purchasePrice": 94000,
+          "sellingPrice": 112500,
+          "subtotal": 225000
+        },
+        {
+          "product": "3a2bcdf18473d817a6419739",
+          "productName": "Pulse Aluminum Smartwatch",
+          "sku": "SM-WRB-309",
+          "quantity": 2,
+          "purchasePrice": 11500,
+          "sellingPrice": 15900,
+          "subtotal": 31800
+        }
+      ],
+      "totalAmount": 256800,
+      "totalCost": 211000,
+      "saleDate": "2026-09-24T09:25:38.861Z",
+      "notes": "Walk-in retail invoice",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-09-24T09:25:38.861Z",
+      "updatedAt": "2026-09-24T09:25:38.861Z"
+    },
+    {
+      "_id": "407f99b9bf933ea940982eb8",
+      "invoiceNumber": "SAL-2026-2004",
+      "customerName": "Harbor Logistics BD",
+      "customerPhone": "+880 1755-609112",
+      "items": [
+        {
+          "product": "1d762204cf590f5057a0d9eb",
+          "productName": "ErgoMesh Executive Chair",
+          "sku": "SM-FRN-508",
+          "quantity": 4,
+          "purchasePrice": 14500,
+          "sellingPrice": 19800,
+          "subtotal": 79200
+        },
+        {
+          "product": "23a89ade27eb851a5df9251c",
+          "productName": "AeroBook Pro 14 Laptop",
+          "sku": "SM-LAP-101",
+          "quantity": 2,
+          "purchasePrice": 78500,
+          "sellingPrice": 92000,
+          "subtotal": 184000
+        }
+      ],
+      "totalAmount": 263200,
+      "totalCost": 215000,
+      "saleDate": "2026-10-27T09:25:38.861Z",
+      "notes": "Branch manager offices",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-10-27T09:25:38.861Z",
+      "updatedAt": "2026-10-27T09:25:38.861Z"
+    },
+    {
+      "_id": "e2a7fd492a1fd3cfff86988f",
+      "invoiceNumber": "SAL-2026-2005",
+      "customerName": "Skyline Design Agency",
+      "customerPhone": "+880 1820-904511",
+      "items": [
+        {
+          "product": "9829736df0a9fc3794b08f72",
+          "productName": "KeyCraft 65% Mechanical Keyboard",
+          "sku": "SM-PER-412",
+          "quantity": 8,
+          "purchasePrice": 4800,
+          "sellingPrice": 6900,
+          "subtotal": 55200
+        },
+        {
+          "product": "5a0a665a186beea08b8fe6c2",
+          "productName": "StudioANC Over-Ear Headphones",
+          "sku": "SM-AUD-204",
+          "quantity": 5,
+          "purchasePrice": 9200,
+          "sellingPrice": 12800,
+          "subtotal": 64000
+        }
+      ],
+      "totalAmount": 119200,
+      "totalCost": 84400,
+      "saleDate": "2026-11-26T09:25:38.861Z",
+      "notes": "Remote work kits",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-11-26T09:25:38.861Z",
+      "updatedAt": "2026-11-26T09:25:38.861Z"
+    },
+    {
+      "_id": "088dca6d922429a644278447",
+      "invoiceNumber": "SAL-2026-2006",
+      "customerName": "Sadia Rahman",
+      "customerPhone": "+880 1611-778420",
+      "items": [
+        {
+          "product": "23a89ade27eb851a5df9251c",
+          "productName": "AeroBook Pro 14 Laptop",
+          "sku": "SM-LAP-101",
+          "quantity": 1,
+          "purchasePrice": 78500,
+          "sellingPrice": 92000,
+          "subtotal": 92000
+        },
+        {
+          "product": "3a2bcdf18473d817a6419739",
+          "productName": "Pulse Aluminum Smartwatch",
+          "sku": "SM-WRB-309",
+          "quantity": 3,
+          "purchasePrice": 11500,
+          "sellingPrice": 15900,
+          "subtotal": 47700
+        }
+      ],
+      "totalAmount": 139700,
+      "totalCost": 113000,
+      "saleDate": "2026-12-25T09:25:38.861Z",
+      "notes": "Express pickup order",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-12-25T09:25:38.861Z",
+      "updatedAt": "2026-12-25T09:25:38.861Z"
+    },
+    {
+      "_id": "621bc9c96ea5e9720946afe0",
+      "invoiceNumber": "SAL-2026-2007",
+      "customerName": "Crescent Retail Group",
+      "customerPhone": "+880 1718-445201",
+      "items": [
+        {
+          "product": "1d762204cf590f5057a0d9eb",
+          "productName": "ErgoMesh Executive Chair",
+          "sku": "SM-FRN-508",
+          "quantity": 2,
+          "purchasePrice": 14500,
+          "sellingPrice": 19800,
+          "subtotal": 39600
+        },
+        {
+          "product": "5a0a665a186beea08b8fe6c2",
+          "productName": "StudioANC Over-Ear Headphones",
+          "sku": "SM-AUD-204",
+          "quantity": 4,
+          "purchasePrice": 9200,
+          "sellingPrice": 12800,
+          "subtotal": 51200
+        },
+        {
+          "product": "c2a7d33bbbc658e544c7ff77",
+          "productName": "AeroDock USB-C Hub 9-in-1",
+          "sku": "SM-PER-419",
+          "quantity": 3,
+          "purchasePrice": 2400,
+          "sellingPrice": 3650,
+          "subtotal": 10950
+        }
+      ],
+      "totalAmount": 101750,
+      "totalCost": 73000,
+      "saleDate": "2026-12-27T09:25:38.861Z",
+      "notes": "HQ procurement",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "status": "completed",
+      "createdAt": "2026-12-27T09:25:38.861Z",
+      "updatedAt": "2026-12-27T09:25:38.861Z"
+    }
+  ],
+  "stockMovements": [
+    {
+      "_id": "61cb9d60c2281f2cba6e12e1",
+      "product": "23a89ade27eb851a5df9251c",
+      "type": "PURCHASE",
+      "quantity": 12,
+      "previousStock": 9,
+      "newStock": 21,
+      "reason": "Supplier invoice PUR-2026-1001",
+      "reference": "PUR-2026-1001",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "date": "2026-08-23T09:25:38.861Z",
+      "createdAt": "2026-08-23T09:25:38.861Z",
+      "updatedAt": "2026-08-23T09:25:38.861Z"
+    },
+    {
+      "_id": "eda5944e91cf6b0d3c9ce3d0",
+      "product": "5a0a665a186beea08b8fe6c2",
+      "type": "PURCHASE",
+      "quantity": 25,
+      "previousStock": 16,
+      "newStock": 41,
+      "reason": "Supplier invoice PUR-2026-1002",
+      "reference": "PUR-2026-1002",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "date": "2026-09-27T09:25:38.861Z",
+      "createdAt": "2026-09-27T09:25:38.861Z",
+      "updatedAt": "2026-09-27T09:25:38.861Z"
+    },
+    {
+      "_id": "8b3a6a41acf9a153e29dc34f",
+      "product": "c2a7d33bbbc658e544c7ff77",
+      "type": "SALE",
+      "quantity": -3,
+      "previousStock": 3,
+      "newStock": 0,
+      "reason": "Sold to Crescent Retail Group",
+      "reference": "SAL-2026-2007",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "date": "2026-12-27T09:25:38.861Z",
+      "createdAt": "2026-12-27T09:25:38.861Z",
+      "updatedAt": "2026-12-27T09:25:38.861Z"
+    },
+    {
+      "_id": "d9afe2229d5a9fd4b9412251",
+      "product": "9829736df0a9fc3794b08f72",
+      "type": "PURCHASE",
+      "quantity": 20,
+      "previousStock": 4,
+      "newStock": 24,
+      "reason": "Supplier invoice PUR-2026-1004",
+      "reference": "PUR-2026-1004",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "date": "2026-12-18T09:25:38.861Z",
+      "createdAt": "2026-12-18T09:25:38.861Z",
+      "updatedAt": "2026-12-18T09:25:38.861Z"
+    },
+    {
+      "_id": "581918755a5ed9e2d73a95d4",
+      "product": "1d762204cf590f5057a0d9eb",
+      "type": "ADJUSTMENT",
+      "quantity": -1,
+      "previousStock": 5,
+      "newStock": 4,
+      "reason": "Showroom display damage write-off",
+      "reference": "ADJ-2026-014",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "date": "2026-12-24T09:25:38.861Z",
+      "createdAt": "2026-12-24T09:25:38.861Z",
+      "updatedAt": "2026-12-24T09:25:38.861Z"
+    },
+    {
+      "_id": "bc8583a97147534d8bfaf913",
+      "product": "3a2bcdf18473d817a6419739",
+      "type": "SALE",
+      "quantity": -3,
+      "previousStock": 8,
+      "newStock": 5,
+      "reason": "Sold to Sadia Rahman",
+      "reference": "SAL-2026-2006",
+      "createdBy": "e5be6d38a0417debfaccb409",
+      "date": "2026-12-25T09:25:38.861Z",
+      "createdAt": "2026-12-25T09:25:38.861Z",
+      "updatedAt": "2026-12-25T09:25:38.861Z"
+    }
+  ],
+  "settings": {
+    "_id": "597964c34b51f98fd5ef33bd",
+    "key": "global",
+    "companyName": "StockMasterBD",
+    "currencyCode": "BDT",
+    "currencySymbol": "৳",
+    "defaultLowStockThreshold": 8,
+    "companyEmail": "support@stockmasterbd.local",
+    "companyPhone": "+880 1700-000000",
+    "companyAddress": "Banani, Dhaka 1213, Bangladesh",
+    "invoicePrefixSale": "SAL",
+    "invoicePrefixPurchase": "PUR",
+    "allowStaffRegistration": true,
+    "updatedAt": "2026-12-28T09:25:38.859Z"
+  },
+  "users": [
+    {
+      "_id": "e5be6d38a0417debfaccb409",
+      "name": "mdsiam miah",
+      "email": "mdsiammiah.350@gmail.com",
+      "password": "$2b$12$sK9gSpxSpAFA3Z21bPxPgeiJrj.jX/HLLJ2hkxoWM7eLH4mkQo5Z.",
+      "role": "admin",
+      "phone": "01314616350",
+      "avatar": "",
+      "isActive": true,
+      "createdAt": "2026-12-28T09:29:18.369Z",
+      "updatedAt": "2026-12-28T09:29:18.369Z"
+    },
+    {
+      "_id": "3d798cc77c06a1f6c425f09a",
+      "name": "mdsiam ahamed",
+      "email": "mdsiamahamed.350@gmail.com",
+      "password": "$2b$12$GKmtYFESU2rN7VEUuuj7NeGC77/icgubvt0OgQ4w9RF1Vw5gBnLBS",
+      "role": "staff",
+      "phone": "",
+      "avatar": "",
+      "isActive": true,
+      "createdAt": "2026-12-28T09:31:52.075Z",
+      "updatedAt": "2026-12-28T09:31:52.075Z"
+    },
+    {
+      "_id": "97cf90a1ef9bb3edc0e189a2",
+      "name": "md siam",
+      "email": "mdsiam.350@gmail.com",
+      "password": "$2b$12$9anwJKfjvqTYHLpXDq.uDOlg/pG1dhKwy7HsafrU5jIu81o41oO8W",
+      "role": "staff",
+      "phone": "01314616350",
+      "avatar": "",
+      "isActive": true,
+      "createdAt": "2026-12-28T10:57:55.459Z",
+      "updatedAt": "2026-12-28T10:58:37.371Z",
+      "lastLoginAt": "2026-12-28T10:58:37.371Z"
+    }
+  ]
+}

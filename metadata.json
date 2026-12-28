@@ -1,0 +1,6 @@
+{
+  "name": "StockMasterBD",
+  "description": "Full-stack inventory management system with product catalog, purchases, sales, stock tracking, analytics reports, and role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
